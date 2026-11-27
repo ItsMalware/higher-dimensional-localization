@@ -30,6 +30,7 @@
 | 8E-I (Grok) | Priority corrections: matched AB vs BA commutator scaling; true closed loop A B B^-1 A^-1 (return error 2.25e-8, cycle fidelity 0.671 vs static 0.685); induced area NOT preserved (+1.1 to +1.2%, convergent). Package in phases/phase-08e-i-priority-corrections/ | Grok package, 2026-11-27 |
 | 8E-J (Grok) | Stronger recursive localization, observer accessibility, matched history dependence; negative-to-moderate overall. Package in phases/phase-08e-j-autonomous/ | Grok packages, 2026-11-27 |
 | 8E-K (Grok) | Refined accessibility: bump width, not depth, controls nonlocal approach; narrow bumps effectively commute (negative result). Memo in phases/phase-08e-k-refined-accessibility/ | Grok memo, 2026-11-27 |
+| 8E-L (Grok) | Wide fields localize strongly (min nonlocal ambient 0.241 with feedback); projection visibility observer sees 0 of 12 sites (model-dependent); history dependence still small; Magnus Omega_1 fidelity 0.99944 under wide recursion. Package in phases/phase-08e-l-stronger-localization/ | Grok package, 2026-11-27 |
 
 ## Claim status
 

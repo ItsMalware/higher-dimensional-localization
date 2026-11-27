@@ -1,0 +1,7 @@
+{
+  "n_control_sites": 12,
+  "n_visible": 0,
+  "n_occluded": 12,
+  "method": "ray-proximity occlusion in R^3 projection",
+  "note": "Negative or partial occlusion is preserved as data; full recoverability via inverse flow remains."
+}

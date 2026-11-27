@@ -1,0 +1,34 @@
+[
+  {
+    "config": "narrow",
+    "min_nonlocal_amb": 1.5130756467183222,
+    "mean_amb": 1.5490535037151254,
+    "max_w": 1.6422086228638053,
+    "reversible_check": "pending",
+    "rev_error": 0.00031032024894037114
+  },
+  {
+    "config": "wide",
+    "min_nonlocal_amb": 0.5942245397771425,
+    "mean_amb": 1.017755690244119,
+    "max_w": 2.322888183301417,
+    "reversible_check": "pending",
+    "rev_error": 0.0008579888624037635
+  },
+  {
+    "config": "wide_strong",
+    "min_nonlocal_amb": 0.3225842511745996,
+    "mean_amb": 0.9612824439254614,
+    "max_w": 3.5949683343263077,
+    "reversible_check": "pending",
+    "rev_error": 0.0030607267676754646
+  },
+  {
+    "config": "feedback",
+    "min_nonlocal_amb": 0.24126773626493253,
+    "mean_amb": 0.8931126724290489,
+    "max_w": 2.6790068871926556,
+    "reversible_check": "pending",
+    "rev_error": 0.0034878727266330067
+  }
+]

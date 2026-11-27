@@ -1,0 +1,71 @@
+{
+  "localization": [
+    {
+      "config": "narrow",
+      "min_nonlocal_amb": 1.5130756467183222,
+      "mean_amb": 1.5490535037151254,
+      "max_w": 1.6422086228638053,
+      "reversible_check": "pending",
+      "rev_error": 0.00031032024894037114
+    },
+    {
+      "config": "wide",
+      "min_nonlocal_amb": 0.5942245397771425,
+      "mean_amb": 1.017755690244119,
+      "max_w": 2.322888183301417,
+      "reversible_check": "pending",
+      "rev_error": 0.0008579888624037635
+    },
+    {
+      "config": "wide_strong",
+      "min_nonlocal_amb": 0.3225842511745996,
+      "mean_amb": 0.9612824439254614,
+      "max_w": 3.5949683343263077,
+      "reversible_check": "pending",
+      "rev_error": 0.0030607267676754646
+    },
+    {
+      "config": "feedback",
+      "min_nonlocal_amb": 0.24126773626493253,
+      "mean_amb": 0.8931126724290489,
+      "max_w": 2.6790068871926556,
+      "reversible_check": "pending",
+      "rev_error": 0.0034878727266330067
+    }
+  ],
+  "visibility": {
+    "n_control_sites": 12,
+    "n_visible": 0,
+    "n_occluded": 12,
+    "method": "ray-proximity occlusion in R^3 projection",
+    "note": "Negative or partial occlusion is preserved as data; full recoverability via inverse flow remains."
+  },
+  "history": [
+    {
+      "depth": 1.0,
+      "geo_diff": 0.0013244286443410414,
+      "fid_AB_vs_BA": 0.999911961946165,
+      "fid_AB_vs_static": 0.999665446415596,
+      "fid_AB_vs_init": 0.9655010899682731
+    },
+    {
+      "depth": 1.6,
+      "geo_diff": 0.003413310256490998,
+      "fid_AB_vs_BA": 0.9997673976838741,
+      "fid_AB_vs_static": 0.9991976170425654,
+      "fid_AB_vs_init": 0.9683217249733137
+    },
+    {
+      "depth": 2.0,
+      "geo_diff": 0.005329733324064001,
+      "fid_AB_vs_BA": 0.9995855417589106,
+      "fid_AB_vs_static": 0.9987059780302564,
+      "fid_AB_vs_init": 0.9709940839078289
+    }
+  ],
+  "quantum_wide": {
+    "fid_Omega1": 0.9994404042405542,
+    "n_steps": 32,
+    "final_max_w": 4.7399698791037626
+  }
+}
