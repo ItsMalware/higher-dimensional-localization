@@ -2,6 +2,10 @@
 
 Collection of physics hypotheses and validation work: entanglement, higher dimensions, recursive folding, geometric action and geometric memory. Sources developed across ChatGPT, Grok and Gemini.
 
+## How the work was divided
+
+ChatGPT gives the work: it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work: they run the experiments and produce the research memos and Python scripts for each phase. Every phase document in this repo is filed under that division, the assignment and audit trail in the ChatGPT source, the execution and deliverables in the Grok and Gemini sources.
+
 ## The hypothesis, in its precise form
 
 A closed material manifold can evolve by a smooth invertible ambient flow so the full material configuration remains recoverable, while the amount of material information accessible to a restricted observer decreases.

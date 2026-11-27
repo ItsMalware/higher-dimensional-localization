@@ -113,7 +113,9 @@ The sources are explicit, and the repo repeats it in every summary: no claim is 
 
 ## Sources for this document
 
-- ChatGPT, "Entanglement And Higher Dimensions" (custom GPT "Mom"), Phases 1-6 from the Grok handoff as revised by ChatGPT; audits Nov 16-26, 2026.
+How the work was divided across the three systems: ChatGPT gives the work (phase assignments, prompts, audits, corrections), and Grok and Gemini do the work (experiments, research memos, Python scripts).
+
+- ChatGPT, "Entanglement And Higher Dimensions" (custom GPT "Mom"), Phases 1-6 from the Grok handoff as revised by ChatGPT; assignments and audits Nov 16-26, 2026.
 - Gemini, "Branch - Resting and Physics Hypotheses", Phase 7B, 7B-R, Phase 8 blueprint, 8A, corrected 8B, 8C, corrected 8D (memo dated 21 November 2026).
 - Grok, "Refer to the Attached Content", originator of the technical handoff for Phases 1-6D; its own phase detail is filed under `phases/` as its summary is completed.
 
