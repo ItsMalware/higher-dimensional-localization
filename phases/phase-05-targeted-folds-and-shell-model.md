@@ -13,5 +13,5 @@ Source: Grok handoff via ChatGPT, with ChatGPT corrections.
 
 ## Phase 5B: Seamless S2 shell in R3
 - Smooth localized folds on a seamless sphere, positive area elements throughout.
-- Reverse error around 1e-6; mild ambient approach between patches.
+- Reverse error around 1e-6; mild ambient approach between patches (Grok handoff numbers: min d_XY around 0.012, min d_3D around 0.47).
 - Status: first genuine shell model, the platform for the Phase 6 observer tests.

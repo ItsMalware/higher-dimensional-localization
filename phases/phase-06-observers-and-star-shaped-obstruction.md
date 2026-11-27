@@ -7,6 +7,8 @@ Does folding a shell reduce what a restricted observer can recover from it? Meas
 
 ## Phase 6A: XY projection observer
 - Ordinary finite-resolution XY projection: no systematic rise in H(M|O) when folded.
+- Grok numbers: seamless S2, three Gaussian-bump folds, 24 fixed angular patches, resolutions epsilon = 0.40, 0.25, 0.15, 0.08. H(M|O) is stable or mildly decreasing; at epsilon = 0.08 it runs 1.119, 1.031, 0.960, 0.950 across the folds, and H(M|full) = 0, the full state stays recoverable.
+- 6A-Optional numbers, for the record: visible-area fraction 0.704 to 0.669 and H(M|O) 1.349 to 1.472 at epsilon = 0.25, area-weighted. Proxy only.
 - 6A-Optional: a point-sampled radial outer-envelope observer showed a modest rise in H(M|O) and a drop in visible fraction. Later recognised as a proxy only, and superseded by 6B.
 
 ## Phase 6B: Exact ray-triangle intersection

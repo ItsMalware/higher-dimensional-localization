@@ -2,9 +2,14 @@
 
 Sources: Grok (6D warp), Gemini (6E smooth shear), audited and corrected in the ChatGPT thread.
 
-## Phase 6D (corrected): Non-radial shear
-- A non-radial shear on a fixed-topology mesh produces rays with up to 6 intersections: non-star-shaped embedded shells are geometrically possible in R3.
-- Correction: the direct warp was apparently self-intersecting, so it is not an embedded-shell success and not a smooth diffeomorphism. Diagnostic only.
+## Phase 6D, first attempts (negative, Grok source)
+- Branch A, localized swirl / vortex (A in 1.5, 2.5, 3.5), and Branch B, strong dimple + ring (A in 2.0, 3.5, 5.0): both leave multi-hit fraction at 0.000, reverse error around 1e-5. The shell remains star-shaped.
+- Grok's explanation: radial or nearly radial flows never reverse radial ordering; a true overhang needs n . r-hat < 0 somewhere, so a ray can enter, hit a folded wall, exit into a pocket, and hit again.
+- Stop rule recorded at 6C / 6D: do not proceed to a quantum bridge on the star-shaped geometry; the next authorized diagnostic was S2 in R4 with a restricted 3D observer, and not 11D or quantum identification.
+
+## Phase 6D Fixed: Non-radial shear
+- Northern material (z > 0.15) given a smooth sideways (+x) and slight downward shift on a fixed-topology subdivided icosahedron. Maximum hits per ray go from 2 (edge grazing, undeformed) to 6: non-star-shaped geometry in R3.
+- Corrections, both kept: Grok notes the warp is algebraic, not yet the integral of a smooth time-dependent vector field, so reversibility, Jacobian and area positivity for the shear were not yet demonstrated. The ChatGPT audit adds that the direct warp was apparently self-intersecting. Either way: diagnostic, not an embedded-shell success.
 
 ## Phase 6E: Gemini's smooth ODE shear
 - Vector field V(x,y,z) = (A w(z), 0, -B w(z)), with w(z) = exp[-(z - z0)^2 / (2 sigma^2)].

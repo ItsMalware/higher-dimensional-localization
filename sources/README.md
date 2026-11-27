@@ -10,7 +10,7 @@ This project was developed across three AI systems, in this order: ChatGPT and G
 ## Grok
 - Conversation: "Refer to the Attached Content - Grok"
 - URL: https://grok.com/c/94583261-4620-4237-83b6-4d3d62acabe9
-- Originator of the Higher-Dimensional Localization technical handoff summarising Phases 1-6D. Full source summary to be added.
+- Originator of the Higher-Dimensional Localization technical handoff summarising Phases 1-6D. Full source summary: grok-refer-to-the-attached-content.md; artifact list: grok-deliverables.md. The Grok chat ends at Phase 6D Fixed plus the handoff; there is no Phase 6E or Phase 7 in it.
 
 ## Gemini
 - Conversation: "Branch - Resting and Physics Hypotheses" (parent: "Resting and Physics Hypotheses")
