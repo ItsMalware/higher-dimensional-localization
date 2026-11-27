@@ -1,5 +1,5 @@
 # Higher-Dimensional Localization
-I started this research to explore whether our universe is part of a larger, recursively folding higher-dimensional structure, where information is never truly lost but becomes inaccessible or appears to transform depending on the dimensions from which it is observed.
+
 Collection of physics hypotheses and validation work: entanglement, higher dimensions, recursive folding, geometric action and geometric memory. Sources developed across ChatGPT, Grok and Gemini.
 
 ## How the work was divided
@@ -20,6 +20,8 @@ Not yet accepted: that recursive folding has been demonstrated to increase restr
 
 - `00-overview.md` - program map, phase index, claim status
 - `01-theory.md` - the theory in full: the question, the hypothesis, the star-shaped obstruction, the quantum bridge, recursive folding, geometric action and memory, codimension saturation, the negative line, and the open questions
+
+- `REPRODUCIBILITY.md` - which experiments can be executed, what they need, and where the raw numerical outputs live
 - `phases/` - one document per phase, with source attribution: quantum baseline (1-3), S1 localization (4), targeted folds and shell model (5), observers and the star-shaped obstruction (6A-6C), shear and multilayer geometry (6D-6E), geometric information flow (7A), the R4 bridge (7B / 7B-R), and both Phase 8 lines, Gemini and ChatGPT, filed separately
 - `glossary.md` - terms as used in this program
 - `concepts/` - observer-independent coupling, geometric action, geometric memory, codimension saturation
@@ -31,4 +33,4 @@ Not yet accepted: that recursive folding has been demonstrated to increase restr
 
 Phase numbers collide across sources. Gemini Phase 8A-8D (morphospace, geometric action) are different experiments from ChatGPT Phase 8A-8D (Folding Chain, Fold Within the Fold). Files are labelled by source so the two lines are never silently merged.
 
-All numerical results are as reported in the source conversations. None have been independently re-run yet, unless a file says so explicitly.
+All numerical results are as reported in the source conversations, with this verification status: ChatGPT's audits of Phases 1-8D included its own independent runs and corrections, recorded in the phase documents and sources/. The Grok 8E line (8E through 8E-L) is Grok-reported and under audit; each phase document states its audit status at the foot. See REPRODUCIBILITY.md for which experiments can be executed from this repo and where the raw outputs live.
