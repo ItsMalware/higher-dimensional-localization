@@ -31,6 +31,7 @@
 | 8E-J (Grok) | Stronger recursive localization, observer accessibility, matched history dependence; negative-to-moderate overall. Package in phases/phase-08e-j-autonomous/ | Grok packages, 2026-11-27 |
 | 8E-K (Grok) | Refined accessibility: bump width, not depth, controls nonlocal approach; narrow bumps effectively commute (negative result). Memo in phases/phase-08e-k-refined-accessibility/ | Grok memo, 2026-11-27 |
 | 8E-L (Grok) | Wide fields localize strongly (min nonlocal ambient 0.241 with feedback); projection visibility observer sees 0 of 12 sites (model-dependent); history dependence still small; Magnus Omega_1 fidelity 0.99944 under wide recursion. Package in phases/phase-08e-l-stronger-localization/ | Grok package, 2026-11-27 |
+| 8E-M (Grok) | Visibility controls: occlusion is radius and angle dependent, 8E-L's 0 of 12 is the large-radius limit; strong-regime history geometry difference grows to 6.7e-2 but path fidelity stays 0.9915; correlation redistribution over five wide folds, fidelity to initial 0.996 to 0.664, no saturation. Package in phases/phase-08e-m-visibility-controls/ | Grok package, 2026-11-27 |
 
 ## Claim status
 

@@ -1,0 +1,62 @@
+[
+  {
+    "observer": "north",
+    "radius": 0.05,
+    "n_visible": 12
+  },
+  {
+    "observer": "north",
+    "radius": 0.1,
+    "n_visible": 10
+  },
+  {
+    "observer": "north",
+    "radius": 0.15,
+    "n_visible": 8
+  },
+  {
+    "observer": "north",
+    "radius": 0.25,
+    "n_visible": 0
+  },
+  {
+    "observer": "equator",
+    "radius": 0.05,
+    "n_visible": 12
+  },
+  {
+    "observer": "equator",
+    "radius": 0.1,
+    "n_visible": 8
+  },
+  {
+    "observer": "equator",
+    "radius": 0.15,
+    "n_visible": 6
+  },
+  {
+    "observer": "equator",
+    "radius": 0.25,
+    "n_visible": 4
+  },
+  {
+    "observer": "south",
+    "radius": 0.05,
+    "n_visible": 12
+  },
+  {
+    "observer": "south",
+    "radius": 0.1,
+    "n_visible": 10
+  },
+  {
+    "observer": "south",
+    "radius": 0.15,
+    "n_visible": 8
+  },
+  {
+    "observer": "south",
+    "radius": 0.25,
+    "n_visible": 2
+  }
+]
