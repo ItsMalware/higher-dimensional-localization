@@ -1,0 +1,33 @@
+# Overview: Higher-Dimensional Localization Hypothesis
+
+## Program
+
+1. Quantum baseline: in a closed system under unitary evolution, global entropy stays 0 while subsystem entropy can rise (Phases 1-3).
+2. Geometric localization: smooth, reversible folding of shells (S1, then S2) brings intrinsically distant material regions close in ambient space, or into shared restricted-observer views (Phases 4-6).
+3. The bridge question: can geometry alone, through an observer-independent coupling, generate quantum correlations / restricted-observer entropy increase (Phases 7-8)?
+
+## Phase index
+
+| Phase | Topic | Main source |
+|---|---|---|
+| 1 | Closed 3-qubit system, global S = 0, subsystem entropy rises | Grok handoff, via ChatGPT |
+| 2 | 8-qubit recursive CNOT, subsystem entropy saturates at 2 bits | Grok handoff, via ChatGPT |
+| 3 | Continuous-time Hamiltonian, norm error ~1e-16 | Grok handoff, via ChatGPT |
+| 4-4D | S1 folds, hinge insertion, first clean reversible smooth flow | Grok / ChatGPT audit |
+| 5A-5B | Targeted folds S1 in R3; seamless S2 shell in R3 | Grok / ChatGPT audit |
+| 6A-6C | Observer tests: projection, exact ray casting, orthographic. Mostly negative | ChatGPT audit |
+| 6D-6E | Non-radial shear, multi-hit rays; Gemini smooth ODE shear | Grok, corrected by Gemini |
+| 7A | Geometric information flow, first geometry-to-information move | Gemini, audited by ChatGPT |
+| 7B | Compact-support R4 fold, observer-independent quantum bridge, claimed LEVEL 3 | Gemini branch |
+| 7B-R | Reproduction audit of 7B | Gemini branch |
+| 7B-RL | Geometric subsystem entropy, Level 3 line | ChatGPT thread |
+| 8 (Gemini) | Raup morphospace, fold morphospace atlas, recursive scaling, geometric action, geometric history and memory (8A-8D) | Gemini branch |
+| 8 (ChatGPT) | Recursive folding audits: Folding Chain (8C), Fold Within the Fold (8D, to R5). Folding alone returned zero entropy increase in these models | ChatGPT thread |
+
+## Claim status
+
+- Accepted as reported: Phases 1-3 quantum baseline; 4D reversible flow; 5B shell model; 6B/6C negative observer results.
+- Candidate, under audit: Phase 6E smooth shear geometry; Phase 7B LEVEL 3 bridge (Gemini line).
+- Not accepted: recursive folding increases restricted material entropy; any equivalence between classical shell-observer entropy and quantum subsystem entropy.
+
+See `corrections-and-negative-results.md` for the full list.
