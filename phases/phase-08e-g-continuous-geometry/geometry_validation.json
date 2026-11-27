@@ -1,0 +1,5 @@
+{
+  "reversibility_error": 8.112212013244857e-10,
+  "geometric_commutator_inf": 0.002491796862393647,
+  "note": "Flows are integrated ODE; sequential by construction. Commutator measured on final embeddings."
+}

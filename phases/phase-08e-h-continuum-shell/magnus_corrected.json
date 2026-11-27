@@ -1,0 +1,7 @@
+{
+  "fid_Omega1": 0.9995809463659104,
+  "fid_Omega1_Omega2": 0.9999984002101104,
+  "commutator_norm": 0.12054172407020888,
+  "Omega2_norm": 0.22671095066334698,
+  "note": "\u03a92 uses pairwise time-weighted nested commutators (improved quadrature)"
+}

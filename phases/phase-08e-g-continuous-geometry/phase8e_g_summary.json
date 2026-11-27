@@ -1,0 +1,40 @@
+{
+  "geometry_validation": {
+    "reversibility_error": 8.112212013244857e-10,
+    "geometric_commutator_inf": 0.002491796862393647,
+    "note": "Flows are integrated ODE; sequential by construction. Commutator measured on final embeddings."
+  },
+  "magnus_continuous": {
+    "fidelity_exact_vs_Omega1": 0.9998912729236547,
+    "fidelity_exact_vs_Omega1_Omega2": 0.9999675901746845,
+    "sample_commutator_norm": 0.06301742642414503,
+    "intH_norm": 10.880785180272673,
+    "geometry": "continuous_vector_field_flow"
+  },
+  "echo_cycle": {
+    "fid_after_cycle_vs_init": 0.29726395608598477,
+    "fid_exact_echo_vs_init": 1.0,
+    "fid_reverse_path_vs_init": 0.29726395608598527,
+    "geometry_return_error": 0.006297055367019078,
+    "note": "Exact echo uses U\u2020 in reverse order. Reverse-path is ordinary forward evolution on reversed schedule."
+  },
+  "fold_order": {
+    "AB": {
+      "MI_mean": 0.04302517601014901,
+      "final_geo_dev": 0.4101137297331075
+    },
+    "BA": {
+      "MI_mean": 0.04393868074293652,
+      "final_geo_dev": 0.4100321224036199
+    },
+    "ABC": {
+      "MI_mean": 0.08160351786114564,
+      "final_geo_dev": 0.6040140997392983
+    },
+    "ACB": {
+      "MI_mean": 0.07988146876511223,
+      "final_geo_dev": 0.6039584259748595
+    }
+  },
+  "sweep_count": 36
+}

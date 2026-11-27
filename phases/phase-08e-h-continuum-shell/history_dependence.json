@@ -1,0 +1,5 @@
+{
+  "final_geometry_diff": 5.1151581096725574e-05,
+  "fid_between_paths": 0.9996567602953629,
+  "note": "Nonzero state difference despite similar endpoints indicates history dependence"
+}

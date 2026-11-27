@@ -1,0 +1,67 @@
+{
+  "geometry": {
+    "n_mesh": 288,
+    "reversibility_error": 5.968257808103283e-09,
+    "geometric_commutator_inf": 0.10969855016724372,
+    "diag_initial": {
+      "mean_r3": 1.0,
+      "std_r3": 0.0,
+      "mean_nn_dist": 0.20338286294562036,
+      "min_nonlocal_amb": 1.5408726335250311,
+      "max_w": 0.0
+    },
+    "diag_after_A": {
+      "mean_r3": 0.9918477463701438,
+      "std_r3": 0.00896695786637146,
+      "mean_nn_dist": 0.199412074842052,
+      "min_nonlocal_amb": 1.4222295548384372,
+      "max_w": 0.6577234810081939
+    },
+    "diag_after_AB": {
+      "mean_r3": 0.9850149858544219,
+      "std_r3": 0.008389864626403263,
+      "mean_nn_dist": 0.19609823331924356,
+      "min_nonlocal_amb": 1.4213070067240707,
+      "max_w": 0.6581747441306445
+    }
+  },
+  "magnus": {
+    "fid_Omega1": 0.9995809463659104,
+    "fid_Omega1_Omega2": 0.9999984002101104,
+    "commutator_norm": 0.12054172407020888,
+    "Omega2_norm": 0.22671095066334698,
+    "note": "\u03a92 uses pairwise time-weighted nested commutators (improved quadrature)"
+  },
+  "closed_loop": {
+    "geo_return_error": 8.820269823972549e-05,
+    "fid_after_cycle": 0.566322555843042,
+    "fid_exact_echo": 1.0,
+    "fid_reverse_path": 0.5663225558430415
+  },
+  "history": {
+    "final_geometry_diff": 5.1151581096725574e-05,
+    "fid_between_paths": 0.9996567602953629,
+    "note": "Nonzero state difference despite similar endpoints indicates history dependence"
+  },
+  "n_sweep": 18,
+  "refinement": [
+    {
+      "n_theta": 8,
+      "n_phi": 16,
+      "n_points": 128,
+      "rev_error": 2.297910967757888e-08
+    },
+    {
+      "n_theta": 12,
+      "n_phi": 24,
+      "n_points": 288,
+      "rev_error": 2.2539777133276373e-08
+    },
+    {
+      "n_theta": 16,
+      "n_phi": 32,
+      "n_points": 512,
+      "rev_error": 1.985798453105203e-08
+    }
+  ]
+}

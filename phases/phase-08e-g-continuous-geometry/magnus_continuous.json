@@ -1,0 +1,7 @@
+{
+  "fidelity_exact_vs_Omega1": 0.9998912729236547,
+  "fidelity_exact_vs_Omega1_Omega2": 0.9999675901746845,
+  "sample_commutator_norm": 0.06301742642414503,
+  "intH_norm": 10.880785180272673,
+  "geometry": "continuous_vector_field_flow"
+}

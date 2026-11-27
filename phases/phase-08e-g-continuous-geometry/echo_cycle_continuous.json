@@ -1,0 +1,7 @@
+{
+  "fid_after_cycle_vs_init": 0.29726395608598477,
+  "fid_exact_echo_vs_init": 1.0,
+  "fid_reverse_path_vs_init": 0.29726395608598527,
+  "geometry_return_error": 0.006297055367019078,
+  "note": "Exact echo uses U\u2020 in reverse order. Reverse-path is ordinary forward evolution on reversed schedule."
+}

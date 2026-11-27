@@ -1,0 +1,26 @@
+{
+  "n_mesh": 288,
+  "reversibility_error": 5.968257808103283e-09,
+  "geometric_commutator_inf": 0.10969855016724372,
+  "diag_initial": {
+    "mean_r3": 1.0,
+    "std_r3": 0.0,
+    "mean_nn_dist": 0.20338286294562036,
+    "min_nonlocal_amb": 1.5408726335250311,
+    "max_w": 0.0
+  },
+  "diag_after_A": {
+    "mean_r3": 0.9918477463701438,
+    "std_r3": 0.00896695786637146,
+    "mean_nn_dist": 0.199412074842052,
+    "min_nonlocal_amb": 1.4222295548384372,
+    "max_w": 0.6577234810081939
+  },
+  "diag_after_AB": {
+    "mean_r3": 0.9850149858544219,
+    "std_r3": 0.008389864626403263,
+    "mean_nn_dist": 0.19609823331924356,
+    "min_nonlocal_amb": 1.4213070067240707,
+    "max_w": 0.6581747441306445
+  }
+}
