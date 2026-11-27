@@ -32,6 +32,10 @@
 | 8E-K (Grok) | Refined accessibility: bump width, not depth, controls nonlocal approach; narrow bumps effectively commute (negative result). Memo in phases/phase-08e-k-refined-accessibility/ | Grok memo, 2026-11-27 |
 | 8E-L (Grok) | Wide fields localize strongly (min nonlocal ambient 0.241 with feedback); projection visibility observer sees 0 of 12 sites (model-dependent); history dependence still small; Magnus Omega_1 fidelity 0.99944 under wide recursion. Package in phases/phase-08e-l-stronger-localization/ | Grok package, 2026-11-27 |
 | 8E-M (Grok) | Visibility controls: occlusion is radius and angle dependent, 8E-L's 0 of 12 is the large-radius limit; strong-regime history geometry difference grows to 6.7e-2 but path fidelity stays 0.9915; correlation redistribution over five wide folds, fidelity to initial 0.996 to 0.664, no saturation. Package in phases/phase-08e-m-visibility-controls/ | Grok package, 2026-11-27 |
+| 8E-N (Grok) | Long chains: 8 wide stages, min nonlocal ambient 1.32 to 0.23, fidelity to initial 0.998 to 0.335, mean MI 0.003 to 0.253, no saturation; history residual grows slowly. Package in phases/phase-08e-n-long-chains/ | Grok package, 2026-11-27 |
+| 8E-O (Grok) | Exact echo after long recursion: echo fidelity 1.0, geometric return error 5.5e-3. Data in phases/phase-08e-o-echo-long-chain/ | Grok data, 2026-11-27 |
+| 8E-P (Grok) | Stronger-coupling history test: path fidelity rises toward 1 as ell shrinks (0.99894 at 0.5, 0.99996 at 0.2). Data in phases/phase-08e-p-strong-coupling-history/ | Grok data, 2026-11-27 |
+| 9 (Grok) | Synthesis of 8E-H to 8E-P: smooth invertible flow, nonlocal proximity, restricted-observer accessibility loss, growing correlations, full global recoverability; large path-order quantum memory NOT observed; no physical claims beyond the toy model. Package in phases/phase-09-synthesis/ | Grok synthesis, 2026-11-27 |
 
 ## Claim status
 
