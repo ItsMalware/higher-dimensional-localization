@@ -4,7 +4,7 @@ Collection of physics hypotheses and validation work: entanglement, higher dimen
 
 ## How the work was divided
 
-ChatGPT gives the work: it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work: they run the experiments and produce the research memos and Python scripts for each phase. Every phase document in this repo is filed under that division, the assignment and audit trail in the ChatGPT source, the execution and deliverables in the Grok and Gemini sources.
+ChatGPT gives the work: it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work: they run the experiments and produce the research memos and Python scripts for each phase. And when Grok is done, he gives his results back to ChatGPT, which is where the audits, the corrections, the revised handoff and the next assignments come from. The loop is: ChatGPT assigns, Grok and Gemini execute, results return to ChatGPT, ChatGPT audits and assigns the next phase. Every phase document in this repo is filed under that division, the assignment and audit trail in the ChatGPT source, the execution and deliverables in the Grok and Gemini sources.
 
 ## The hypothesis, in its precise form
 

@@ -2,7 +2,7 @@
 
 This project was developed across three AI systems, in this order: ChatGPT and Grok first, then Gemini.
 
-How the work was divided: ChatGPT gives the work, it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work, they run the experiments and produce the research memos and Python scripts for each phase.
+How the work was divided: ChatGPT gives the work, it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work, they run the experiments and produce the research memos and Python scripts for each phase. When Grok is done, he gives his results back to ChatGPT, and ChatGPT's audits, corrections, revised handoff and next assignments follow from those returned results. Gemini's audits and results likewise appear inside the ChatGPT thread as uploads.
 
 ## ChatGPT (gives the work)
 - Conversation: "Entanglement And Higher Dimensions", custom GPT "Mom"
