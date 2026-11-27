@@ -15,7 +15,9 @@ Not yet accepted: that recursive folding has been demonstrated to increase restr
 ## Contents
 
 - `00-overview.md` - program map, phase index, claim status
-- `phases/` - one file per phase, with source attribution
+- `01-theory.md` - the theory in full: the question, the hypothesis, the star-shaped obstruction, the quantum bridge, recursive folding, geometric action and memory, codimension saturation, the negative line, and the open questions
+- `phases/` - one document per phase, with source attribution: quantum baseline (1-3), S1 localization (4), targeted folds and shell model (5), observers and the star-shaped obstruction (6A-6C), shear and multilayer geometry (6D-6E), geometric information flow (7A), the R4 bridge (7B / 7B-R), and both Phase 8 lines, Gemini and ChatGPT, filed separately
+- `glossary.md` - terms as used in this program
 - `concepts/` - observer-independent coupling, geometric action, geometric memory, codimension saturation
 - `methods/` - null controls and level classification
 - `sources/` - where each piece came from (ChatGPT, Grok, Gemini), with dates and provenance notes
