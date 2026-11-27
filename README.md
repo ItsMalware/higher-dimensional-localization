@@ -4,6 +4,10 @@ I started this research to explore whether our universe is part of a larger, rec
 
 Collection of physics hypotheses and validation work: entanglement, higher dimensions, recursive folding, geometric action and geometric memory. Sources developed across ChatGPT, Grok and Gemini.
 
+## Video
+
+[What If Our Universe Is Folding?](media/what-if-our-universe-is-folding-extended.mp4) (90 seconds): a short visual introduction to the hypothesis and what the simulations found. The folding imagery is a conceptual visualization, not a literal rendering of four-dimensional physics.
+
 ## How the work was divided
 
 ChatGPT gives the work: it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work: they run the experiments and produce the research memos and Python scripts for each phase. And when Grok is done, he gives his results back to ChatGPT, which is where the audits, the corrections, the revised handoff and the next assignments come from. The loop is: ChatGPT assigns, Grok and Gemini execute, results return to ChatGPT, ChatGPT audits and assigns the next phase. Every phase document in this repo is filed under that division, the assignment and audit trail in the ChatGPT source, the execution and deliverables in the Grok and Gemini sources.
