@@ -36,6 +36,7 @@
 | 8E-O (Grok) | Exact echo after long recursion: echo fidelity 1.0, geometric return error 5.5e-3. Data in phases/phase-08e-o-echo-long-chain/ | Grok data, 2026-11-27 |
 | 8E-P (Grok) | Stronger-coupling history test: path fidelity rises toward 1 as ell shrinks (0.99894 at 0.5, 0.99996 at 0.2). Data in phases/phase-08e-p-strong-coupling-history/ | Grok data, 2026-11-27 |
 | 9 (Grok) | Synthesis of 8E-H to 8E-P: smooth invertible flow, nonlocal proximity, restricted-observer accessibility loss, growing correlations, full global recoverability; large path-order quantum memory NOT observed; no physical claims beyond the toy model. Package in phases/phase-09-synthesis/ | Grok synthesis, 2026-11-27 |
+| 10 (Grok) | Observer reconstruction with depth-buffered projection and persistent labels: reconstruction error is real but NOT monotonic in fold depth (oscillates about 0.3 to 0.5), two views beat one, no accessibility threshold or scaling law yet; MI keeps growing; history stays small. Package in phases/phase-10-observer-reconstruction/ | Grok package, 2026-11-27 |
 
 ## Claim status
 
