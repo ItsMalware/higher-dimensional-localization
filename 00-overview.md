@@ -23,6 +23,8 @@
 | 7B-RL | Geometric subsystem entropy, Level 3 line | ChatGPT thread |
 | 8 (Gemini) | Raup morphospace, fold morphospace atlas, recursive scaling, geometric action, geometric history and memory (8A-8D) | Gemini branch |
 | 8 (ChatGPT) | Recursive folding audits: Folding Chain (8C), Fold Within the Fold (8D, to R5). Folding alone returned zero entropy increase in these models | ChatGPT thread |
+| 8E (Grok, smooth flow) | Smooth, reversible, non-singular flow in R4, five-stage invagination. ChatGPT preliminary audit: not yet verified, Page curve wording struck | Grok, audited by ChatGPT |
+| 8E (Grok, geometric history) | Experiments A-F continuing Gemini 8D: action vs MI, Magnus, closed-cycle memory, fold order, recursive memory, adiabatic comparator. Full audit package in phase8e-audit-package/ | Grok package, 2026-11-27 |
 
 ## Claim status
 
