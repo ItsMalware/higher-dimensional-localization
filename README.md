@@ -1,5 +1,7 @@
 # Higher-Dimensional Localization
 
+I started this research to explore whether our universe is part of a larger, recursively folding higher-dimensional structure, where information is never truly lost but becomes inaccessible or appears to transform depending on the dimensions from which it is observed.
+
 Collection of physics hypotheses and validation work: entanglement, higher dimensions, recursive folding, geometric action and geometric memory. Sources developed across ChatGPT, Grok and Gemini.
 
 ## How the work was divided
