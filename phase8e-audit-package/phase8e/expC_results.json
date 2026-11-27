@@ -1,8 +1,0 @@
-{
-  "fid_after_cycle_vs_init": 0.3276734325018122,
-  "fid_after_echo_vs_init": 0.03456702808261758,
-  "fid_static_vs_init": 0.40929280277604463,
-  "MI_mean_after_cycle": 0.10597904899655106,
-  "MI_mean_init": 0.0,
-  "note": "Nonzero residual after geometric return indicates accumulated unitary memory from noncommuting sequence."
-}
