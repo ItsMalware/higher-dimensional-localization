@@ -1,0 +1,7 @@
+{
+  "sequence": "ABB^{-1}A^{-1}",
+  "geo_return_error": 2.2539774584967587e-08,
+  "fid_after_cycle": 0.6708988655389396,
+  "fid_exact_echo": 1.0,
+  "fid_static_control": 0.6853313694685141
+}

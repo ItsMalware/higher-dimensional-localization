@@ -1,0 +1,3 @@
+# Phase 8E-J Package - Note
+
+Added 2026-11-27 from two uploads by Yasmine: Phase8E_J_Progress_Package.zip (canonical, 13 files: research memo, progress memo, phase8e_j.py, core_from_8e_i.py, 9 JSON results) and Phase8E_J_Autonomous_Package.zip (earlier delivery of the same phase). Where the two packages differed (phase8e_j.py, phase8e_j_summary.json, observer_accessibility.json), the Progress versions are the canonical files in this folder and the Autonomous versions are preserved with an _autonomous suffix. All other files were identical between the packages. Phase document: ../phase-08e-j-autonomous.md. Researcher: Grok, autonomous continuation from Phase 8E-I.

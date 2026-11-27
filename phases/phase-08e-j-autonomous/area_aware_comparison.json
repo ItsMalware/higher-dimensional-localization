@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "relative_area_change": 0.019916102099942455,
+    "reversibility_error": 1.414705591389065e-08,
+    "max_w": 0.6577235098317415
+  },
+  "area_corrected": {
+    "relative_area_change": -0.02313559903894367,
+    "reversibility_error": 5.353399181937113e-08,
+    "max_w": 0.6478432998081064
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "localization": [
+    {
+      "depth": 1.2,
+      "min_nonlocal_amb": 1.5476360348295524,
+      "mean_amb": 1.421437384973725,
+      "max_w": 1.0532664134990757
+    },
+    {
+      "depth": 1.8,
+      "min_nonlocal_amb": 1.5464055481701742,
+      "mean_amb": 1.4508904800560773,
+      "max_w": 1.5806596546574765
+    },
+    {
+      "depth": 2.5,
+      "min_nonlocal_amb": 1.590600101267636,
+      "mean_amb": 1.5181164063386692,
+      "max_w": 2.1963028647298795
+    }
+  ],
+  "accessibility_sample": [
+    {
+      "threshold": 0.8,
+      "n_accessible": 4,
+      "n_inaccessible": 8,
+      "fraction_inaccessible": 0.6666666666666666
+    },
+    {
+      "threshold": 1.2,
+      "n_accessible": 8,
+      "n_inaccessible": 4,
+      "fraction_inaccessible": 0.3333333333333333
+    },
+    {
+      "threshold": 1.6,
+      "n_accessible": 10,
+      "n_inaccessible": 2,
+      "fraction_inaccessible": 0.16666666666666666
+    },
+    {
+      "threshold": 2.0,
+      "n_accessible": 12,
+      "n_inaccessible": 0,
+      "fraction_inaccessible": 0.0
+    }
+  ],
+  "history": [
+    {
+      "depth": 0.8,
+      "geo_diff": 5.115153589885235e-05,
+      "fid_path1_vs_path2": 0.9996915398845253,
+      "fid_path1_vs_static": 0.9992936957810572,
+      "fid_path1_vs_init": 0.8654840171468082
+    },
+    {
+      "depth": 1.5,
+      "geo_diff": 0.00018152696276854674,
+      "fid_path1_vs_path2": 0.9982357670584855,
+      "fid_path1_vs_static": 0.9961799968656694,
+      "fid_path1_vs_init": 0.8787196024634504
+    },
+    {
+      "depth": 2.2,
+      "geo_diff": 0.00039377291307607365,
+      "fid_path1_vs_path2": 0.9950273334686475,
+      "fid_path1_vs_static": 0.9893698132885652,
+      "fid_path1_vs_init": 0.8952451692067744
+    }
+  ],
+  "strong_action": {
+    "depth": 2.0,
+    "fid_to_Omega1": 0.9981878465307626,
+    "n_segments": 36
+  }
+}

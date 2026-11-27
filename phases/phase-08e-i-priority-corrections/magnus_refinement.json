@@ -1,0 +1,20 @@
+[
+  {
+    "n_steps": 10,
+    "fid_state1_Omega1": 0.998809814532327,
+    "fid_state1_Omega2": 0.9999956498565364,
+    "fid_state2_Omega1": 0.9991980911409151
+  },
+  {
+    "n_steps": 20,
+    "fid_state1_Omega1": 0.9988223915926965,
+    "fid_state1_Omega2": 0.9999956082759186,
+    "fid_state2_Omega1": 0.9991950364247768
+  },
+  {
+    "n_steps": 40,
+    "fid_state1_Omega1": 0.9988339949018221,
+    "fid_state1_Omega2": 0.9999956055351423,
+    "fid_state2_Omega1": 0.9991970583591234
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "depth": 0.5,
+    "geo_return": 3.1184607864748193e-09,
+    "fid_cycle": 0.6767295069145817,
+    "fid_echo": 1.0,
+    "fid_static": 0.6853313694685115,
+    "cycle_minus_static": -0.008601862553929807
+  },
+  {
+    "depth": 1.0,
+    "geo_return": 5.342836037480758e-08,
+    "fid_cycle": 0.6709013451878546,
+    "fid_echo": 1.0,
+    "fid_static": 0.6853313694685115,
+    "cycle_minus_static": -0.014430024280656872
+  },
+  {
+    "depth": 1.5,
+    "geo_return": 2.8344597187424103e-07,
+    "fid_cycle": 0.6672788800558096,
+    "fid_echo": 1.0,
+    "fid_static": 0.6853313694685115,
+    "cycle_minus_static": -0.018052489412701878
+  },
+  {
+    "depth": 2.0,
+    "geo_return": 9.180245700290968e-07,
+    "fid_cycle": 0.665062371237531,
+    "fid_echo": 1.0,
+    "fid_static": 0.6853313694685115,
+    "cycle_minus_static": -0.020268998230980495
+  }
+]

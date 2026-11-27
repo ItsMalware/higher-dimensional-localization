@@ -1,0 +1,56 @@
+{
+  "commutator_scaling": [
+    {
+      "depth": 0.3,
+      "duration": 1.0,
+      "commutator_inf": 7.141241938013465e-06
+    },
+    {
+      "depth": 0.6,
+      "duration": 1.0,
+      "commutator_inf": 2.8690910106099476e-05
+    },
+    {
+      "depth": 1.0,
+      "duration": 1.0,
+      "commutator_inf": 8.014679550455428e-05
+    },
+    {
+      "depth": 1.5,
+      "duration": 1.0,
+      "commutator_inf": 0.00018152780138258606
+    }
+  ],
+  "true_closed_loop": {
+    "sequence": "ABB^{-1}A^{-1}",
+    "geo_return_error": 2.2539774584967587e-08,
+    "fid_after_cycle": 0.6708988655389396,
+    "fid_exact_echo": 1.0,
+    "fid_static_control": 0.6853313694685141
+  },
+  "area": {
+    "relative_change": 0.011845705206543213
+  },
+  "magnus_refinement": [
+    {
+      "n_steps": 10,
+      "fid_state1_Omega1": 0.998809814532327,
+      "fid_state1_Omega2": 0.9999956498565364,
+      "fid_state2_Omega1": 0.9991980911409151
+    },
+    {
+      "n_steps": 20,
+      "fid_state1_Omega1": 0.9988223915926965,
+      "fid_state1_Omega2": 0.9999956082759186,
+      "fid_state2_Omega1": 0.9991950364247768
+    },
+    {
+      "n_steps": 40,
+      "fid_state1_Omega1": 0.9988339949018221,
+      "fid_state1_Omega2": 0.9999956055351423,
+      "fid_state2_Omega1": 0.9991970583591234
+    }
+  ],
+  "n_time_deform": 9,
+  "n_recursive_steps": 4
+}

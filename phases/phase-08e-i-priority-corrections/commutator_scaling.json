@@ -1,0 +1,22 @@
+[
+  {
+    "depth": 0.3,
+    "duration": 1.0,
+    "commutator_inf": 7.141241938013465e-06
+  },
+  {
+    "depth": 0.6,
+    "duration": 1.0,
+    "commutator_inf": 2.8690910106099476e-05
+  },
+  {
+    "depth": 1.0,
+    "duration": 1.0,
+    "commutator_inf": 8.014679550455428e-05
+  },
+  {
+    "depth": 1.5,
+    "duration": 1.0,
+    "commutator_inf": 0.00018152780138258606
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "threshold": 0.8,
+    "n_accessible": 4,
+    "n_inaccessible": 8,
+    "fraction_inaccessible": 0.6666666666666666
+  },
+  {
+    "threshold": 1.2,
+    "n_accessible": 8,
+    "n_inaccessible": 4,
+    "fraction_inaccessible": 0.3333333333333333
+  },
+  {
+    "threshold": 1.6,
+    "n_accessible": 10,
+    "n_inaccessible": 2,
+    "fraction_inaccessible": 0.16666666666666666
+  },
+  {
+    "threshold": 2.0,
+    "n_accessible": 12,
+    "n_inaccessible": 0,
+    "fraction_inaccessible": 0.0
+  },
+  {
+    "note": "Full material configuration remains recoverable by inverse flow regardless of observer threshold"
+  }
+]

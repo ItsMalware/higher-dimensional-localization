@@ -27,6 +27,9 @@
 | 8E (Grok, geometric history) | Experiments A-F continuing Gemini 8D: action vs MI, Magnus, closed-cycle memory, fold order, recursive memory, adiabatic comparator. Full audit package in phases/phase-08e-grok-geometric-history/ | Grok package, 2026-11-27 |
 | 8E-G (Grok) | Continuous ambient vector-field flow replaces discrete displacements; flows do not commute (2.49e-3); Magnus survives; echo corrected to exact inverse (1.000000). Package in phases/phase-08e-g-continuous-geometry/ | Grok package, 2026-11-27 |
 | 8E-H (Grok) | Continuum shell, 288-point mesh, RK2; commutator 1.10e-1; corrected Omega_2 fidelity 0.999998; closed-loop return error 8.82e-5, cycle fidelity 0.566. Package in phases/phase-08e-h-continuum-shell/ | Grok package, 2026-11-27 |
+| 8E-I (Grok) | Priority corrections: matched AB vs BA commutator scaling; true closed loop A B B^-1 A^-1 (return error 2.25e-8, cycle fidelity 0.671 vs static 0.685); induced area NOT preserved (+1.1 to +1.2%, convergent). Package in phases/phase-08e-i-priority-corrections/ | Grok package, 2026-11-27 |
+| 8E-J (Grok) | Stronger recursive localization, observer accessibility, matched history dependence; negative-to-moderate overall. Package in phases/phase-08e-j-autonomous/ | Grok packages, 2026-11-27 |
+| 8E-K (Grok) | Refined accessibility: bump width, not depth, controls nonlocal approach; narrow bumps effectively commute (negative result). Memo in phases/phase-08e-k-refined-accessibility/ | Grok memo, 2026-11-27 |
 
 ## Claim status
 

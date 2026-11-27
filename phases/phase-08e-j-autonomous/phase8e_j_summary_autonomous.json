@@ -1,0 +1,80 @@
+{
+  "area_comparison": {
+    "baseline": {
+      "relative_area_change": 0.019916102099942455,
+      "reversibility_error": 1.414705591389065e-08,
+      "max_w": 0.6577235098317415
+    },
+    "area_corrected": {
+      "relative_area_change": -0.02313559903894367,
+      "reversibility_error": 5.353399181937113e-08,
+      "max_w": 0.6478432998081064
+    }
+  },
+  "strong_recursive_steps": 5,
+  "accessibility_records": 12,
+  "history_sweep": [
+    {
+      "depth": 0.6,
+      "geo_diff_AB_BA": 2.8690871112152516e-05,
+      "fid_AB_vs_BA": 0.9998309573551302,
+      "fid_AB_vs_static": 0.9996191056402687,
+      "mean_mi_AB": 0.09788969031265438
+    },
+    {
+      "depth": 1.0,
+      "geo_diff_AB_BA": 8.014649000809282e-05,
+      "fid_AB_vs_BA": 0.9993911950403509,
+      "fid_AB_vs_static": 0.9986875831023304,
+      "mean_mi_AB": 0.09771584971427852
+    },
+    {
+      "depth": 1.4,
+      "geo_diff_AB_BA": 0.00015792670665379371,
+      "fid_AB_vs_BA": 0.9985100243881119,
+      "fid_AB_vs_static": 0.9968882944148575,
+      "mean_mi_AB": 0.09740925946059034
+    },
+    {
+      "depth": 1.8,
+      "geo_diff_AB_BA": 0.00026237322325159407,
+      "fid_AB_vs_BA": 0.9970791876845413,
+      "fid_AB_vs_static": 0.9940138609471091,
+      "mean_mi_AB": 0.0974339653572123
+    }
+  ],
+  "memory_vs_strength": [
+    {
+      "depth": 0.5,
+      "geo_return": 3.1184607864748193e-09,
+      "fid_cycle": 0.6767295069145817,
+      "fid_echo": 1.0,
+      "fid_static": 0.6853313694685115,
+      "cycle_minus_static": -0.008601862553929807
+    },
+    {
+      "depth": 1.0,
+      "geo_return": 5.342836037480758e-08,
+      "fid_cycle": 0.6709013451878546,
+      "fid_echo": 1.0,
+      "fid_static": 0.6853313694685115,
+      "cycle_minus_static": -0.014430024280656872
+    },
+    {
+      "depth": 1.5,
+      "geo_return": 2.8344597187424103e-07,
+      "fid_cycle": 0.6672788800558096,
+      "fid_echo": 1.0,
+      "fid_static": 0.6853313694685115,
+      "cycle_minus_static": -0.018052489412701878
+    },
+    {
+      "depth": 2.0,
+      "geo_return": 9.180245700290968e-07,
+      "fid_cycle": 0.665062371237531,
+      "fid_echo": 1.0,
+      "fid_static": 0.6853313694685115,
+      "cycle_minus_static": -0.020268998230980495
+    }
+  ]
+}
