@@ -1,7 +1,7 @@
 # Phase 8E (Grok, geometric-history line): Experiments A-F - Action, Magnus, Memory, Fold Order
 
 Source: Phase8E_Complete_Audit_Package.zip, uploaded by Yasmine 2026-11-27. Researcher: Grok, continuing from Gemini's Phase 8D. Memo dated 27 November 2026.
-Full package, code, data and plots: ../phase8e-audit-package/phase8e/ in this repo (memo, phase8e_research.py, post_analysis.py, JSON results, PNG plots, NPY arrays, reproducibility notes).
+Full package, code, data and plots: phase-08e-grok-geometric-history/ in this same phases folder (memo, phase8e_research.py, post_analysis.py, JSON results, PNG plots, NPY arrays, reproducibility notes).
 
 This is a different Phase 8E from Grok's smooth-flow-in-R4 Phase 8E (phase-08e-grok-smooth-flow-r4.md). Two Phase 8Es, filed separately.
 
