@@ -1,4 +1,4 @@
-# Phase 9 (Gemini): Synthesis - Continuum Recursive Shell: Localization, Accessibility, and Quantum Memory
+# Phase 9 (Grok): Synthesis - Continuum Recursive Shell: Localization, Accessibility, and Quantum Memory
 
 Source: Phase9_Synthesis_Package.zip, uploaded by Yasmine 2026-11-27. Synthesis memo dated 27 November 2026, consolidating Phases 8E-H through 8E-P.
 Full package: phase-09-synthesis/ in this phases folder (synthesis memo, phase8e_final.py, the Phase 8E-O and 8E-P script).
@@ -15,4 +15,4 @@ Negative or modest results, preserved in the synthesis: no sudden onset of large
 Phase 9 conclusion, as stated in the memo: a seamless, continuously evolving, recursively folded shell in R4 can increase nonlocal geometric proximity, reduce accessibility for restricted (projection/occlusion) observers, and generate growing quantum correlations among sampled material sites, while preserving complete global recoverability via the inverse flow and exact unitary echo. Statements are limited to the mathematical flow, the numerical shell, and the 12-site toy model; no broader physical theory is asserted, and no horizon or Page curve claims are made.
 
 ## Status
-Gemini's synthesis of the 8E line (attribution corrected 2026-11-28: Yasmine confirmed Phase 9 and Phase 10 are Gemini's work, not Grok's). Not yet audited by ChatGPT at filing; GPT's audit packet as sent by Yasmine covers 8E through 8E-K, and the L/M follow-up packet is filed in sources/ but not yet sent.
+Grok's synthesis of his own 8E line. Attribution note, 2026-11-28: the Phase 9 synthesis and the Phase 10 progress package are Grok's; Gemini's separate line is the Phase 10 Observer Correction Suite (10B, 10C, 10D). An interim edit crediting Gemini for Phase 9 and 10 was reversed the same day on Yasmine's clarification. Not yet audited by ChatGPT at filing; GPT's audit packet as sent by Yasmine covers 8E through 8E-K, and the L/M follow-up packet is filed in sources/ but not yet sent.

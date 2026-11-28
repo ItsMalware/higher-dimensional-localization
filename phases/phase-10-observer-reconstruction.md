@@ -1,4 +1,4 @@
-# Phase 10 (Gemini): Observer Reconstruction and Information Accessibility
+# Phase 10 (Grok): Observer Reconstruction and Information Accessibility
 
 Source: Phase10_Progress_Package.zip, uploaded by Yasmine 2026-11-27. Progress memo dated 27 November 2026. Builds on the Phase 9 continuum shell.
 Full package: phase-10-observer-reconstruction/ in this phases folder (progress memo, phase10.py, JSON results including full MI matrices).
@@ -12,10 +12,10 @@ A concrete observation map, replacing the earlier ray-proximity diagnostic: orth
 - Quantum information: full pairwise MI matrices under progressive localization; mean MI 0.0014 (stage 0), 0.0117 (stage 2), 0.0307 (stage 4); max MI 0.017 to 0.442. Correlations grow steadily (complete matrices in full_mi.json).
 - Matched-endpoint history: geometry difference 0.008 to 0.033 over depths 1.2-2.4; complete-state fidelity 0.99932 down to 0.99679. Path-order differences remain small.
 - The memo's own answers: restricted observers can fail to recover a fraction of material labels under this map; the loss is view- and resolution-dependent and not monotonic in fold depth; full ambient recoverability coexists with nonzero observer-limited reconstruction error; no quantum-gravity or cosmological claims.
-- Next steps proposed by Gemini: higher-resolution depth buffers, perspective observers, conditional-entropy estimate under an explicit noise model.
+- Next steps proposed by Grok: higher-resolution depth buffers, perspective observers, conditional-entropy estimate under an explicit noise model.
 
 ## Note on the observer line
 This depth-buffer model is the most explicit observer construction in the program so far, and its non-monotonic result qualifies the simpler Phase 8E-L / 8E-M projection-occlusion findings: accessibility loss is real under these maps but does not grow steadily with folding. Filed as reported; reconciliation across observer models is an audit question for ChatGPT.
 
 ## Status
-Gemini-reported, not yet audited by ChatGPT at filing.
+Grok-reported, not yet audited by ChatGPT at filing.
