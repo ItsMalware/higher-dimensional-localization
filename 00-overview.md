@@ -37,6 +37,7 @@
 | 8E-P (Grok) | Stronger-coupling history test: path fidelity rises toward 1 as ell shrinks (0.99894 at 0.5, 0.99996 at 0.2). Data in phases/phase-08e-p-strong-coupling-history/ | Grok data, 2026-11-27 |
 | 9 (Grok) | Synthesis of 8E-H to 8E-P: smooth invertible flow, nonlocal proximity, restricted-observer accessibility loss, growing correlations, full global recoverability; large path-order quantum memory NOT observed; no physical claims beyond the toy model. Package in phases/phase-09-synthesis/ | Grok synthesis, 2026-11-27 |
 | 10 (Grok) | Observer reconstruction with depth-buffered projection and persistent labels: reconstruction error is real but NOT monotonic in fold depth (oscillates about 0.3 to 0.5), two views beat one, no accessibility threshold or scaling law yet; MI keeps growing; history stays small. Package in phases/phase-10-observer-reconstruction/ | Grok package, 2026-11-27 |
+| 10C-10D | Watertight visibility fixes a baseline rasterization defect (part of Phase 10's stage-0 error was artifact); Stage 3 carries a proven omnidirectional topological enclosure of about 2.39% by exact winding numbers, cross-checked by ray escape; Stage 4's loss of enclosure is winding cancellation (eversion); a purpose-built 4D-bypass flow sustains an enclosed pocket across stages 3-5; information-dimension rate D_inf = P_hid validated to 1e-4. Package in phases/phase-10c-10d-enclosure/ | Package, 2026-11-28 |
 
 ## Claim status
 

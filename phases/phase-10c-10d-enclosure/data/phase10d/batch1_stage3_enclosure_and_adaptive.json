@@ -1,0 +1,19 @@
+{
+  "sub": 3,
+  "Q": 3,
+  "n_samples": 3840,
+  "inv_err": 2.6564771000662116e-07,
+  "hidden_240_pct": 2.3922280605020796,
+  "hidden_1000_pct": 2.367700515925563,
+  "hidden_2000_pct": 2.3418718500842295,
+  "hidden_6000_pct": 2.3418718500842295,
+  "hidden_adaptive_pct": 2.3418718500842295,
+  "winding_both_nonzero_pct": 2.3173023511060378,
+  "both_ray_hidden_and_winding_enclosed_pct": 2.3173023511060378,
+  "ray_hidden_but_touches_w0_pct": 0.024569498978191558,
+  "winding_enclosed_but_ray_escaped_pct": 0.0,
+  "winding_pairs_pct": {
+    "(0, 1)": 97.6826976488951,
+    "(1, 2)": 2.317302351106036
+  }
+}
