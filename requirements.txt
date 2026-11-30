@@ -1,0 +1,15 @@
+# Dependencies for every runnable experiment in this repository.
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# numpy + scipy        — required by all phase scripts
+# matplotlib           — required by the phases that emit PNG plots
+#                        (08E-G, 08E-grok-geometric-history, 08E-H, 08E-I, 08E-J)
+# pandas               — required only by phases/phase-10c-10d-enclosure/src
+#
+# Versions match phases/phase-08e-grok-geometric-history/requirements.txt,
+# which is the environment the packaged Phase 8E results were produced in.
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.9
+pandas>=2.0

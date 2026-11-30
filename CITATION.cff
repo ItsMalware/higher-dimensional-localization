@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Higher-Dimensional Localization"
+message: >-
+  If you refer to this work, please cite it as below. Note that this is
+  exploratory, non-peer-reviewed research; see
+  corrections-and-negative-results.md for superseded claims.
+type: dataset
+authors:
+  - alias: ItsMalware
+repository-code: "https://github.com/ItsMalware/higher-dimensional-localization"
+abstract: >-
+  A collection of physics hypotheses and validation work on whether a closed
+  material manifold can evolve by a smooth invertible ambient flow such that
+  the full configuration remains recoverable while the information accessible
+  to a restricted observer decreases. Covers entanglement, higher dimensions,
+  recursive folding, geometric action and geometric memory, with simulation
+  packages and negative results recorded per phase.
+keywords:
+  - mathematical-physics
+  - quantum-information
+  - differential-geometry
+  - numerical-simulation
+  - open-research
+license: CC-BY-4.0

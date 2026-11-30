@@ -3,8 +3,9 @@
 Entry point for running the experiments in this repository and finding the raw numerical outputs.
 
 ## Environment
-- Python 3.x with NumPy and SciPy (see phases/phase-08e-grok-geometric-history/requirements.txt).
-- No other dependencies for the packaged experiments. Each script is self-contained and writes its outputs beside itself.
+- Python 3.x. Install everything with `pip install -r requirements.txt` (top level).
+- NumPy and SciPy are needed by every phase script. Matplotlib is additionally required by the phases that emit PNG plots (08E-G, 08E Grok geometric history, 08E-H, 08E-I, 08E-J), and pandas by `phases/phase-10c-10d-enclosure/src`. Pinned versions match phases/phase-08e-grok-geometric-history/requirements.txt, the environment the packaged Phase 8E results were produced in.
+- Beyond those, each script is self-contained and writes its outputs beside itself.
 - Deterministic runs: the Phase 8E package sets np.random.seed(42); its REPRODUCIBILITY.md (in phases/phase-08e-grok-geometric-history/) lists discretizations, sector, and known limitations for that package.
 
 ## Runnable experiments (scripts in this repo)

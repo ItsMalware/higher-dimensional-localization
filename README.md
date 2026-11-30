@@ -40,3 +40,26 @@ Not yet accepted: that recursive folding has been demonstrated to increase restr
 Phase numbers collide across sources. Gemini Phase 8A-8D (morphospace, geometric action) are different experiments from ChatGPT Phase 8A-8D (Folding Chain, Fold Within the Fold). Files are labelled by source so the two lines are never silently merged.
 
 All numerical results are as reported in the source conversations, with this verification status: ChatGPT's audits of Phases 1-8D included its own independent runs and corrections, recorded in the phase documents and sources/. The Grok 8E line (8E through 8E-L) is Grok-reported and under audit; each phase document states its audit status at the foot. See REPRODUCIBILITY.md for which experiments can be executed from this repo and where the raw outputs live.
+
+---
+
+## Running the experiments
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for which phases are executable from this repository and where each one writes its raw outputs.
+
+---
+
+## License and citation
+
+The written research — documents, memos, figures and result files — is under
+[CC BY 4.0](LICENSE). The Python scripts are under the [MIT License](LICENSE-CODE).
+Reuse and build on it with attribution; `CITATION.cff` gives a citable form.
+
+The licence governs reuse, not correctness. This is exploratory, non-peer-reviewed
+work: read [corrections-and-negative-results.md](corrections-and-negative-results.md)
+for superseded claims and the do-not-claim list before citing any result.
