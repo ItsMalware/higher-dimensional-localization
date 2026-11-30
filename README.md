@@ -58,6 +58,7 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for which phases are executable fro
 
 The written research — documents, memos, figures and result files — is under
 [CC BY 4.0](LICENSE). The Python scripts are under the [MIT License](LICENSE-CODE).
+[NOTICE.md](NOTICE.md) states which licence covers what.
 Reuse and build on it with attribution; `CITATION.cff` gives a citable form.
 
 The licence governs reuse, not correctness. This is exploratory, non-peer-reviewed
