@@ -1,0 +1,46 @@
+[
+  {
+    "D": 4,
+    "min_nonlocal_ambient": 1.1989970327993251,
+    "min_nonlocal_projected": 1.1451582069744013,
+    "gap_proj_minus_amb": -0.05383882582492383,
+    "invertibility_error": 1.3357759343080033e-11,
+    "mean_MI_ambient": 0.002283570817366594,
+    "mean_MI_projected": 0.006365125579228649,
+    "MI_gap": 0.004081554761862055,
+    "w_max": 2.4561773167924947
+  },
+  {
+    "D": 5,
+    "min_nonlocal_ambient": 1.255067617978511,
+    "min_nonlocal_projected": 1.0714205329740591,
+    "gap_proj_minus_amb": -0.18364708500445182,
+    "invertibility_error": 1.5811019160594242e-11,
+    "mean_MI_ambient": 0.0022671449628119257,
+    "mean_MI_projected": 0.007003059859883665,
+    "MI_gap": 0.004735914897071739,
+    "w_max": 2.50232504737767
+  },
+  {
+    "D": 6,
+    "min_nonlocal_ambient": 1.2891431589803635,
+    "min_nonlocal_projected": 0.9984697127494667,
+    "gap_proj_minus_amb": -0.29067344623089675,
+    "invertibility_error": 1.859035148044086e-11,
+    "mean_MI_ambient": 0.002293640380905987,
+    "mean_MI_projected": 0.007900716057893336,
+    "MI_gap": 0.005607075676987349,
+    "w_max": 2.542248887564334
+  },
+  {
+    "D": 7,
+    "min_nonlocal_ambient": 1.2791210721000075,
+    "min_nonlocal_projected": 0.9227100622420953,
+    "gap_proj_minus_amb": -0.3564110098579122,
+    "invertibility_error": 2.213201844014634e-11,
+    "mean_MI_ambient": 0.00240699857651387,
+    "mean_MI_projected": 0.00925760874909033,
+    "MI_gap": 0.00685061017257646,
+    "w_max": 2.5751031862685916
+  }
+]
