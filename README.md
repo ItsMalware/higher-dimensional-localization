@@ -8,6 +8,10 @@ Collection of physics hypotheses and validation work: entanglement, higher dimen
 
 [What If Our Universe Is Folding?](media/what-if-our-universe-is-folding-extended.mp4) (90 seconds): a short visual introduction to the hypothesis and what the simulations found. The folding imagery is a conceptual visualization, not a literal rendering of four-dimensional physics.
 
+## Roadmap
+
+[ROADMAP.md](ROADMAP.md) sets out the end goal and the strict proof order for Phases 16 to 19: close the 4D loophole with a 6-port R8 simplex router (16A), compose lens and router end to end (16B), unify the classical and quantum observer results in one theorem (Phase 17), scale the patch partition to the continuum (Phase 18), and finish with a referee-ready monograph (Phase 19).
+
 ## How the work was divided
 
 ChatGPT gives the work: it sets the phase assignments, writes the prompts, and audits and corrects what comes back. Grok and Gemini do the work: they run the experiments and produce the research memos and Python scripts for each phase. And when Grok is done, he gives his results back to ChatGPT, which is where the audits, the corrections, the revised handoff and the next assignments come from. The loop is: ChatGPT assigns, Grok and Gemini execute, results return to ChatGPT, ChatGPT audits and assigns the next phase. Every phase document in this repo is filed under that division, the assignment and audit trail in the ChatGPT source, the execution and deliverables in the Grok and Gemini sources.
