@@ -1,0 +1,12 @@
+{
+  "sub3_faces": 1280,
+  "sub4_faces": 5120,
+  "max_port_placement_error_8d": 3.02e-07,
+  "stationary_patch_contamination_R_contam": 0.0,
+  "sub3_end_to_end_reverse_rk4_error": 6.771e-06,
+  "sub4_end_to_end_reverse_rk4_error": 4.512e-05,
+  "sub4_max_stretch_methodA_axial_vortex": 43.66,
+  "sub4_max_stretch_methodB_orbital_stir": 27.32,
+  "chamberA_spectator_min_clearance_8d": 1.2356,
+  "chamberA_spectator_min_clearance_4d": 0.7819
+}
