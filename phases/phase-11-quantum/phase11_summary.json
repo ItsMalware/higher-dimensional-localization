@@ -1,0 +1,73 @@
+{
+  "short_range": [
+    {
+      "ell": 0.15,
+      "purity_4d": 1.0000000000000004,
+      "purity_3d": 0.9999999999999998,
+      "purity_iso": 1.0000000000000004,
+      "mean_MI_4d": 4.864302017682139e-06,
+      "mean_MI_3d": 0.000799222887519534,
+      "mean_MI_iso": 6.96007391362871e-06,
+      "fid_4d_vs_iso": 0.9999992754074014,
+      "fid_4d_vs_3d": 0.997760440420746,
+      "fid_3d_vs_iso": 0.997811417185227
+    },
+    {
+      "ell": 0.2,
+      "purity_4d": 1.0000000000000004,
+      "purity_3d": 1.0000000000000013,
+      "purity_iso": 1.0000000000000004,
+      "mean_MI_4d": 6.856446702860552e-05,
+      "mean_MI_3d": 0.0024584357755071634,
+      "mean_MI_iso": 0.00010033449323906631,
+      "fid_4d_vs_iso": 0.9999834412547896,
+      "fid_4d_vs_3d": 0.9928875434887032,
+      "fid_3d_vs_iso": 0.9932671050009824
+    },
+    {
+      "ell": 0.3,
+      "purity_4d": 1.0,
+      "purity_3d": 0.9999999999999998,
+      "purity_iso": 1.0,
+      "mean_MI_4d": 0.0010174250613077037,
+      "mean_MI_3d": 0.008675247837756894,
+      "mean_MI_iso": 0.0014975646309269945,
+      "fid_4d_vs_iso": 0.9995967295938897,
+      "fid_4d_vs_3d": 0.9777097924809868,
+      "fid_3d_vs_iso": 0.9805466780603379
+    },
+    {
+      "ell": 0.42,
+      "purity_4d": 1.0,
+      "purity_3d": 1.0000000000000004,
+      "purity_iso": 0.9999999999999996,
+      "mean_MI_4d": 0.0049656880562747524,
+      "mean_MI_3d": 0.020101623396503707,
+      "mean_MI_iso": 0.00711928692255986,
+      "fid_4d_vs_iso": 0.9974865549248039,
+      "fid_4d_vs_3d": 0.9591530672076458,
+      "fid_3d_vs_iso": 0.9677976201898018
+    }
+  ],
+  "fold_order": {
+    "geo_diff": 0.060788452643044,
+    "state_fid": 0.9999902041920844,
+    "mean_abs_MI_diff": 3.360889956492027e-05,
+    "purity_AB": 1.0000000000000004,
+    "purity_BA": 0.9999999999999993,
+    "mean_MI_AB": 9.444510816228425e-05,
+    "mean_MI_BA": 0.00013095022234729106
+  },
+  "pocket_magnus": {
+    "MI_boundary_pair": 0.009480439576444087,
+    "MI_exterior_pair": 2.1489817122034936e-08,
+    "purity": 1.0000000000000004,
+    "fid_Omega1": 0.9999999999888651,
+    "fid_Omega1_Omega2": 1.0000000000000009,
+    "note": "Boundary vs exterior uses fixed site pairs as proxies; Magnus checked on stages 1-3 of coupled flow."
+  },
+  "global_purity_baseline": 1.0,
+  "reverse_rk4_invertibility_error": 1.9885501214428336e-09,
+  "w_max_final": 2.6962114013448155,
+  "note": "x4 modulation bounded by tanh + 4D Gaussian envelope. All states remain pure."
+}

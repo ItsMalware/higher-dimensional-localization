@@ -1,0 +1,8 @@
+{
+  "MI_boundary_pair": 0.009480439576444087,
+  "MI_exterior_pair": 2.1489817122034936e-08,
+  "purity": 1.0000000000000004,
+  "fid_Omega1": 0.9999999999888651,
+  "fid_Omega1_Omega2": 1.0000000000000009,
+  "note": "Boundary vs exterior uses fixed site pairs as proxies; Magnus checked on stages 1-3 of coupled flow."
+}
