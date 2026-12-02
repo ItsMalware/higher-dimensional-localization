@@ -1,0 +1,9 @@
+{
+  "scanned_cycles": 10000,
+  "best_spontaneous_recurrence_cycle": 10000,
+  "best_spontaneous_bell_fidelity": 0.3468419250774172,
+  "best_spontaneous_I_R_Q0_bits": 0.4396845168658594,
+  "median_I_R_Q0_cycles_5_to_30": 0.0439118298336621,
+  "echo_mid_cycle5_I_R_Q0_bits": 0.13786974533985696,
+  "echo_refocused_cycle10_I_R_Q0_bits": 1.9999999999999953
+}
